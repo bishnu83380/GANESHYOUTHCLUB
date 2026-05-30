@@ -1,0 +1,1378 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ganesh Puja Youth Club – Kadalipal Village</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Tiro+Devanagari+Sanskrit:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --saffron: #E8651A;
+    --deep-saffron: #C4501A;
+    --gold: #D4A017;
+    --gold-light: #F5C842;
+    --cream: #FDF6EC;
+    --cream-dark: #F5E6CE;
+    --maroon: #7D1C1C;
+    --maroon-light: #A02828;
+    --deep-green: #1A4A2E;
+    --lotus-pink: #D4607A;
+    --dark: #1A0A00;
+    --text-body: #3B1F0A;
+    --text-muted: #7A5430;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text-body);
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: rgba(125,28,28,0.96);
+    backdrop-filter: blur(8px);
+    padding: 0 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+    border-bottom: 2px solid var(--gold);
+  }
+
+  .nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+  }
+
+  .nav-om {
+    font-family: 'Tiro Devanagari Sanskrit', serif;
+    font-size: 2rem;
+    color: var(--gold-light);
+    line-height: 1;
+    text-shadow: 0 0 20px rgba(212,160,23,0.6);
+  }
+
+  .nav-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.2;
+  }
+
+  .nav-title small {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 400;
+    color: rgba(255,255,255,0.65);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+
+  .nav-links a {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: rgba(255,255,255,0.85);
+    text-decoration: none;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--gold-light); }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: var(--maroon);
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 80% 60% at 50% 40%, rgba(232,101,26,0.25) 0%, transparent 70%),
+      radial-gradient(ellipse 40% 40% at 80% 20%, rgba(212,160,23,0.15) 0%, transparent 60%),
+      linear-gradient(180deg, #5A0F0F 0%, #7D1C1C 40%, #3D0C0C 100%);
+  }
+
+  /* Decorative mandala rings */
+  .mandala-ring {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(212,160,23,0.15);
+    top: 50%; left: 50%;
+    transform: translate(-50%,-50%);
+    animation: rotate 40s linear infinite;
+  }
+  .mandala-ring:nth-child(1) { width: 600px; height: 600px; animation-duration: 60s; }
+  .mandala-ring:nth-child(2) { width: 480px; height: 480px; border-color: rgba(232,101,26,0.12); animation-direction: reverse; animation-duration: 45s; }
+  .mandala-ring:nth-child(3) { width: 360px; height: 360px; border-color: rgba(212,160,23,0.2); animation-duration: 30s; }
+
+  @keyframes rotate { to { transform: translate(-50%,-50%) rotate(360deg); } }
+
+  .hero-content {
+    position: relative;
+    text-align: center;
+    padding: 8rem 2rem 4rem;
+    max-width: 780px;
+  }
+
+  .hero-pre {
+    font-family: 'Tiro Devanagari Sanskrit', serif;
+    font-size: 2.8rem;
+    color: var(--gold-light);
+    display: block;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 0 40px rgba(245,200,66,0.5);
+    animation: fadeDown 1s ease both;
+  }
+
+  .hero-sub-pre {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.55);
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(212,160,23,0.3);
+    padding: 4px 16px;
+    border-radius: 20px;
+    margin-bottom: 1.5rem;
+    animation: fadeDown 1s 0.15s ease both;
+  }
+
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.4rem, 6vw, 4rem);
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fff;
+    margin-bottom: 0.5rem;
+    animation: fadeDown 1s 0.3s ease both;
+    text-shadow: 0 4px 30px rgba(0,0,0,0.4);
+  }
+
+  .hero-title span {
+    color: var(--gold-light);
+    font-style: italic;
+  }
+
+  .hero-village {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.2rem, 3vw, 1.8rem);
+    font-weight: 400;
+    font-style: italic;
+    color: rgba(255,255,255,0.75);
+    margin-bottom: 2rem;
+    animation: fadeDown 1s 0.45s ease both;
+  }
+
+  .hero-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    animation: fadeDown 1s 0.6s ease both;
+  }
+
+  .hero-divider::before,
+  .hero-divider::after {
+    content: '';
+    flex: 1;
+    max-width: 100px;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--gold));
+  }
+  .hero-divider::after {
+    background: linear-gradient(to left, transparent, var(--gold));
+  }
+
+  .hero-lotus {
+    font-size: 1.6rem;
+    color: var(--gold-light);
+  }
+
+  .hero-desc {
+    font-size: 1.05rem;
+    color: rgba(255,255,255,0.7);
+    line-height: 1.8;
+    max-width: 520px;
+    margin: 0 auto 2.5rem;
+    font-weight: 300;
+    animation: fadeDown 1s 0.75s ease both;
+  }
+
+  .hero-ctas {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    animation: fadeDown 1s 0.9s ease both;
+  }
+
+  .btn-primary {
+    display: inline-block;
+    padding: 14px 32px;
+    background: var(--saffron);
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: none;
+    border-radius: 4px;
+    letter-spacing: 0.05em;
+    transition: background 0.2s, transform 0.15s;
+    border: 2px solid var(--saffron);
+  }
+
+  .btn-primary:hover { background: var(--deep-saffron); border-color: var(--deep-saffron); transform: translateY(-2px); }
+
+  .btn-outline {
+    display: inline-block;
+    padding: 14px 32px;
+    background: transparent;
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: none;
+    border-radius: 4px;
+    letter-spacing: 0.05em;
+    transition: background 0.2s, transform 0.15s;
+    border: 2px solid rgba(255,255,255,0.4);
+  }
+
+  .btn-outline:hover { background: rgba(255,255,255,0.1); transform: translateY(-2px); }
+
+  .hero-scroll {
+    position: absolute;
+    bottom: 2.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    color: rgba(255,255,255,0.4);
+    font-size: 0.72rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    animation: bounce 2s 2s ease-in-out infinite;
+  }
+
+  .scroll-line {
+    width: 1px;
+    height: 36px;
+    background: linear-gradient(to bottom, rgba(212,160,23,0.6), transparent);
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(8px); }
+  }
+
+  @keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ── SECTION BASE ── */
+  section { padding: 5rem 2rem; }
+
+  .container { max-width: 1100px; margin: 0 auto; }
+
+  .section-label {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--saffron);
+    display: block;
+    margin-bottom: 0.75rem;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--maroon);
+    margin-bottom: 1rem;
+  }
+
+  .section-title em { font-style: italic; color: var(--saffron); }
+
+  .section-intro {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    line-height: 1.8;
+    max-width: 580px;
+  }
+
+  /* ── ABOUT ── */
+  .about { background: var(--cream); }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+    margin-top: 3rem;
+  }
+
+  .about-visual {
+    position: relative;
+  }
+
+  .about-frame {
+    background: linear-gradient(135deg, var(--maroon) 0%, #5A0F0F 100%);
+    border-radius: 8px;
+    padding: 3rem 2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .about-frame::before {
+    content: '';
+    position: absolute;
+    inset: 8px;
+    border: 1px solid rgba(212,160,23,0.3);
+    border-radius: 4px;
+    pointer-events: none;
+  }
+
+  .about-ganapati {
+    font-family: 'Tiro Devanagari Sanskrit', serif;
+    font-size: 7rem;
+    color: var(--gold-light);
+    line-height: 1;
+    text-shadow: 0 0 40px rgba(245,200,66,0.4);
+    display: block;
+    margin-bottom: 1rem;
+  }
+
+  .about-frame-quote {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-style: italic;
+    color: rgba(255,255,255,0.8);
+    line-height: 1.6;
+  }
+
+  .about-frame-quote span {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--gold-light);
+    margin-top: 0.5rem;
+    font-style: normal;
+    font-family: 'DM Sans', sans-serif;
+    letter-spacing: 0.1em;
+  }
+
+  .stat-row {
+    display: flex;
+    gap: 2rem;
+    margin-top: 2.5rem;
+  }
+
+  .stat {
+    text-align: center;
+  }
+
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 900;
+    color: var(--saffron);
+    display: block;
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-top: 4px;
+  }
+
+  .about-text p {
+    font-size: 1rem;
+    color: var(--text-body);
+    line-height: 1.85;
+    margin-bottom: 1.2rem;
+  }
+
+  /* ── ACTIVITIES ── */
+  .activities { background: var(--cream-dark); }
+
+  .activities-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .activity-card {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid rgba(125,28,28,0.1);
+    transition: transform 0.25s, box-shadow 0.25s;
+  }
+
+  .activity-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(125,28,28,0.12);
+  }
+
+  .card-icon-area {
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.5rem;
+    position: relative;
+  }
+
+  .card-icon-area::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0; right: 0;
+    height: 40%;
+    background: linear-gradient(to top, rgba(255,255,255,0.4), transparent);
+  }
+
+  .ci-saffron { background: linear-gradient(135deg, #E8651A22, #E8651A44); }
+  .ci-gold    { background: linear-gradient(135deg, #D4A01722, #D4A01744); }
+  .ci-maroon  { background: linear-gradient(135deg, #7D1C1C22, #7D1C1C44); }
+  .ci-green   { background: linear-gradient(135deg, #1A4A2E22, #1A4A2E44); }
+  .ci-pink    { background: linear-gradient(135deg, #D4607A22, #D4607A44); }
+  .ci-blue    { background: linear-gradient(135deg, #1A4A8022, #1A4A8044); }
+
+  .card-body {
+    padding: 1.5rem;
+  }
+
+  .card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--maroon);
+    margin-bottom: 0.5rem;
+  }
+
+  .card-desc {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    line-height: 1.7;
+  }
+
+  /* ── PUJA EVENTS ── */
+  .events { background: var(--maroon); position: relative; overflow: hidden; }
+
+  .events::before {
+    content: '';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(232,101,26,0.15) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+
+  .events-inner { position: relative; }
+
+  .events .section-title { color: #fff; }
+  .events .section-intro { color: rgba(255,255,255,0.65); }
+  .events .section-label { color: var(--gold-light); }
+
+  .timeline {
+    margin-top: 3rem;
+    position: relative;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 32px;
+    top: 0; bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--gold), transparent);
+  }
+
+  .timeline-item {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2.5rem;
+    align-items: flex-start;
+  }
+
+  .tl-day {
+    min-width: 64px;
+    height: 64px;
+    background: var(--saffron);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border: 3px solid var(--gold);
+    position: relative;
+    z-index: 1;
+  }
+
+  .tl-day-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-weight: 900;
+    color: #fff;
+    line-height: 1;
+  }
+
+  .tl-day-label {
+    font-size: 0.6rem;
+    font-weight: 600;
+    color: rgba(255,255,255,0.8);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .tl-content {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(212,160,23,0.2);
+    border-radius: 6px;
+    padding: 1.2rem 1.5rem;
+    flex: 1;
+  }
+
+  .tl-event-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 0.3rem;
+  }
+
+  .tl-event-detail {
+    font-size: 0.88rem;
+    color: rgba(255,255,255,0.6);
+    line-height: 1.6;
+  }
+
+  .tl-badge {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 3px 12px;
+    border-radius: 20px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    background: rgba(212,160,23,0.2);
+    color: var(--gold-light);
+    letter-spacing: 0.06em;
+  }
+
+  /* ── GALLERY ── */
+  .gallery { background: var(--cream); }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto auto;
+    gap: 1rem;
+    margin-top: 3rem;
+  }
+
+  .gallery-item {
+    border-radius: 6px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+  }
+
+  .gallery-item:first-child {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+
+  .gallery-placeholder {
+    width: 100%;
+    padding-top: 75%;
+    position: relative;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+
+  .gallery-item:first-child .gallery-placeholder {
+    padding-top: 100%;
+  }
+
+  .gallery-fill {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 2.5rem;
+  }
+
+  .gallery-fill span {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: rgba(255,255,255,0.7);
+    text-align: center;
+    line-height: 1.3;
+  }
+
+  .gf1 { background: linear-gradient(135deg, #8B1A1A, #5A0F0F); }
+  .gf2 { background: linear-gradient(135deg, #B5500A, #7A2E05); }
+  .gf3 { background: linear-gradient(135deg, #1A4A2E, #0F2E1A); }
+  .gf4 { background: linear-gradient(135deg, #6A3A00, #3D2000); }
+  .gf5 { background: linear-gradient(135deg, #A02828, #601818); }
+  .gf6 { background: linear-gradient(135deg, #C4501A, #8B2E0A); }
+  .gf7 { background: linear-gradient(135deg, #4A2040, #2A1028); }
+
+  .gallery-upload-note {
+    margin-top: 1.5rem;
+    text-align: center;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    font-style: italic;
+  }
+
+  /* ── COMMITTEE ── */
+  .committee { background: var(--cream-dark); }
+
+  .members-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .member-card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 1.5rem 1rem;
+    text-align: center;
+    border: 1px solid rgba(125,28,28,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .member-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(125,28,28,0.1);
+  }
+
+  .member-avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--maroon), var(--saffron));
+    margin: 0 auto 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #fff;
+    border: 3px solid var(--gold);
+  }
+
+  .member-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--maroon);
+    margin-bottom: 0.25rem;
+  }
+
+  .member-role {
+    font-size: 0.78rem;
+    color: var(--saffron);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  /* ── CONTACT ── */
+  .contact { background: var(--cream); }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    margin-top: 3rem;
+    align-items: start;
+  }
+
+  .contact-info-block {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .contact-item {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+
+  .contact-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, var(--maroon), var(--deep-saffron));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    flex-shrink: 0;
+  }
+
+  .contact-item-text strong {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 2px;
+  }
+
+  .contact-item-text p {
+    font-size: 0.98rem;
+    color: var(--text-body);
+    line-height: 1.5;
+  }
+
+  .contact-form {
+    background: #fff;
+    border-radius: 10px;
+    padding: 2rem;
+    border: 1px solid rgba(125,28,28,0.1);
+    box-shadow: 0 8px 30px rgba(125,28,28,0.06);
+  }
+
+  .form-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--maroon);
+    margin-bottom: 1.5rem;
+  }
+
+  .form-group {
+    margin-bottom: 1.25rem;
+  }
+
+  .form-group label {
+    display: block;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 6px;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1.5px solid rgba(125,28,28,0.15);
+    border-radius: 6px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem;
+    color: var(--text-body);
+    background: var(--cream);
+    outline: none;
+    transition: border-color 0.2s;
+  }
+
+  .form-group input:focus,
+  .form-group textarea:focus {
+    border-color: var(--saffron);
+  }
+
+  .form-group textarea { height: 100px; resize: vertical; }
+
+  .btn-submit {
+    width: 100%;
+    padding: 13px;
+    background: var(--saffron);
+    color: #fff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-top: 0.5rem;
+  }
+
+  .btn-submit:hover { background: var(--deep-saffron); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--dark);
+    padding: 3rem 2rem;
+    text-align: center;
+  }
+
+  .footer-om {
+    font-family: 'Tiro Devanagari Sanskrit', serif;
+    font-size: 2.5rem;
+    color: var(--gold-light);
+    display: block;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 0 20px rgba(245,200,66,0.3);
+  }
+
+  .footer-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 0.3rem;
+  }
+
+  .footer-sub {
+    font-size: 0.82rem;
+    color: rgba(255,255,255,0.4);
+    margin-bottom: 2rem;
+  }
+
+  .footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    list-style: none;
+    margin-bottom: 2rem;
+  }
+
+  .footer-links a {
+    font-size: 0.82rem;
+    color: rgba(255,255,255,0.5);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .footer-links a:hover { color: var(--gold-light); }
+
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.08);
+    padding-top: 1.5rem;
+    font-size: 0.78rem;
+    color: rgba(255,255,255,0.3);
+  }
+
+  .footer-bottom strong { color: rgba(255,255,255,0.5); }
+
+  /* ── GOLD DIVIDER ── */
+  .gold-divider {
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(to right, var(--gold), var(--saffron));
+    margin: 1.5rem 0;
+    border-radius: 2px;
+  }
+
+  /* ── SCROLL ANIMATION ── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .about-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .cards-grid { grid-template-columns: repeat(2, 1fr); }
+    .members-grid { grid-template-columns: repeat(2, 1fr); }
+    .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    .gallery-item:first-child { grid-column: span 1; grid-row: span 1; }
+    .nav-links { display: none; }
+  }
+
+  @media (max-width: 600px) {
+    .cards-grid { grid-template-columns: 1fr; }
+    .members-grid { grid-template-columns: repeat(2, 1fr); }
+    .stat-row { gap: 1rem; }
+    .hero-ctas { flex-direction: column; align-items: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-brand">
+    <span class="nav-om">ॐ</span>
+    <span class="nav-title">
+      Ganesh Puja Youth Club
+      <small>Kadalipal Village</small>
+    </span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#activities">Activities</a></li>
+    <li><a href="#events">Events</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#committee">Committee</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="mandala-ring"></div>
+  <div class="mandala-ring"></div>
+  <div class="mandala-ring"></div>
+  <div class="hero-content">
+    <span class="hero-pre">गणेशाय नमः</span>
+    <span class="hero-sub-pre">Est. Kadalipal Village • Odisha</span>
+    <h1 class="hero-title">Ganesh Puja <span>Youth Club</span></h1>
+    <p class="hero-village">Kadalipal Village, Odisha</p>
+    <div class="hero-divider">
+      <span class="hero-lotus">🌸</span>
+    </div>
+    <p class="hero-desc">
+      Celebrating devotion, community spirit, and cultural heritage — uniting the youth of Kadalipal Village in service and festivity.
+    </p>
+    <div class="hero-ctas">
+      <a href="#events" class="btn-primary">🪔 Upcoming Puja</a>
+      <a href="#about" class="btn-outline">Learn More</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    scroll
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="about-frame">
+          <span class="about-ganapati">🐘</span>
+          <p class="about-frame-quote">
+            "Vakratunda Mahakaya, Suryakoti Samaprabha — May you bless all our endeavours without any obstacles."
+            <span>— Ganesh Vandana</span>
+          </p>
+        </div>
+        <div class="stat-row" style="justify-content:center; margin-top: 1.5rem;">
+          <div class="stat">
+            <span class="stat-num">10+</span>
+            <span class="stat-label">Years of Puja</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">200+</span>
+            <span class="stat-label">Members</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label" style="align-self:center; font-size:0.7rem;"></span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">1</span>
+            <span class="stat-label">Village, United</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <span class="section-label">About Us</span>
+        <h2 class="section-title">Rooted in faith,<br><em>driven by youth</em></h2>
+        <div class="gold-divider"></div>
+        <p>
+          The Ganesh Puja Youth Club of Kadalipal Village was born from the collective spirit of young villagers who wanted to honour Lord Ganesha — the remover of obstacles — while nurturing community bonds that last a lifetime.
+        </p>
+        <p>
+          Every year, we organise a vibrant multi-day Ganesh Chaturthi celebration that draws the entire village together. Beyond the festival, our club runs year-round programmes focused on education, sports, environmental awareness, and cultural preservation.
+        </p>
+        <p>
+          We believe that devotion and development go hand in hand — a stronger community is the greatest offering we can make at Bappa's feet.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACTIVITIES -->
+<section class="activities" id="activities">
+  <div class="container">
+    <div class="activities-header reveal">
+      <div>
+        <span class="section-label">What We Do</span>
+        <h2 class="section-title">Our <em>Activities</em></h2>
+      </div>
+      <p class="section-intro" style="max-width:360px">From sacred rituals to community service — the club is active year-round.</p>
+    </div>
+    <div class="cards-grid">
+      <div class="activity-card reveal">
+        <div class="card-icon-area ci-saffron">🙏</div>
+        <div class="card-body">
+          <h3 class="card-title">Ganesh Chaturthi Festival</h3>
+          <p class="card-desc">Our grand annual celebration with idol installation, puja rituals, bhajan nights, prasad distribution, and a spectacular visarjan procession.</p>
+        </div>
+      </div>
+      <div class="activity-card reveal">
+        <div class="card-icon-area ci-gold">🎭</div>
+        <div class="card-body">
+          <h3 class="card-title">Cultural Programmes</h3>
+          <p class="card-desc">Dance, drama, music performances by local youth that preserve and celebrate Odia traditions and bring the village alive with art.</p>
+        </div>
+      </div>
+      <div class="activity-card reveal">
+        <div class="card-icon-area ci-green">📚</div>
+        <div class="card-body">
+          <h3 class="card-title">Education Support</h3>
+          <p class="card-desc">Study circles, scholarship drives, and academic mentoring for students in the village who need encouragement and resources.</p>
+        </div>
+      </div>
+      <div class="activity-card reveal">
+        <div class="card-icon-area ci-maroon">🌱</div>
+        <div class="card-body">
+          <h3 class="card-title">Eco-Friendly Puja</h3>
+          <p class="card-desc">We use clay idols and natural colours, and organise village clean-up drives before and after the festival to protect our environment.</p>
+        </div>
+      </div>
+      <div class="activity-card reveal">
+        <div class="card-icon-area ci-pink">🏏</div>
+        <div class="card-body">
+          <h3 class="card-title">Sports & Tournaments</h3>
+          <p class="card-desc">Annual cricket, kabaddi, and athletics tournaments that foster teamwork, fitness, and friendly competition among village youth.</p>
+        </div>
+      </div>
+      <div class="activity-card reveal">
+        <div class="card-icon-area ci-blue">🤝</div>
+        <div class="card-body">
+          <h3 class="card-title">Community Service</h3>
+          <p class="card-desc">Blood donation camps, health awareness drives, and assistance to elderly and differently-abled villagers throughout the year.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="events" id="events">
+  <div class="container events-inner">
+    <div class="reveal">
+      <span class="section-label">Festival Schedule</span>
+      <h2 class="section-title">Ganesh Chaturthi <em>2025</em></h2>
+      <p class="section-intro">Mark your calendars — ten days of devotion, joy, and togetherness at Kadalipal Village.</p>
+    </div>
+    <div class="timeline reveal">
+      <div class="timeline-item">
+        <div class="tl-day">
+          <span class="tl-day-num">27</span>
+          <span class="tl-day-label">Aug</span>
+        </div>
+        <div class="tl-content">
+          <div class="tl-event-name">Ganesh Chaturthi — Idol Installation (Pratishtha)</div>
+          <div class="tl-event-detail">Auspicious installation of Lord Ganesha's idol at the pandal. Puja starts at sunrise. All villagers warmly invited.</div>
+          <span class="tl-badge">Main Day</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-day">
+          <span class="tl-day-num">28–31</span>
+          <span class="tl-day-label">Aug</span>
+        </div>
+        <div class="tl-content">
+          <div class="tl-event-name">Evening Bhajans & Aarti</div>
+          <div class="tl-event-detail">Daily devotional singing, cultural performances, prasad distribution and community gatherings at the village pandal.</div>
+          <span class="tl-badge">Every Evening 7 PM</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-day">
+          <span class="tl-day-num">1–3</span>
+          <span class="tl-day-label">Sep</span>
+        </div>
+        <div class="tl-content">
+          <div class="tl-event-name">Cultural Night & Competitions</div>
+          <div class="tl-event-detail">Youth talent show, dance performances, and traditional competitions. Open to all age groups.</div>
+          <span class="tl-badge">6 PM Onwards</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-day">
+          <span class="tl-day-num">5</span>
+          <span class="tl-day-label">Sep</span>
+        </div>
+        <div class="tl-content">
+          <div class="tl-event-name">Visarjan — Grand Procession</div>
+          <div class="tl-event-detail">The grand immersion procession with music, dance, and lights through the village. A joyous farewell until next year. Ganpati Bappa Morya!</div>
+          <span class="tl-badge">Anant Chaturdashi</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Memories</span>
+      <h2 class="section-title">Festival <em>Gallery</em></h2>
+      <p class="section-intro">Glimpses of faith, festivity, and fellowship from our celebrations over the years.</p>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item">
+        <div class="gallery-placeholder">
+          <div class="gallery-fill gf1">
+            🪔
+            <span>Idol Installation<br>Main Pandal</span>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-placeholder">
+          <div class="gallery-fill gf2">🥁<span>Bhajan Night</span></div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-placeholder">
+          <div class="gallery-fill gf3">🌺<span>Prasad Distribution</span></div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-placeholder">
+          <div class="gallery-fill gf4">🎶<span>Cultural Programme</span></div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-placeholder">
+          <div class="gallery-fill gf5">🐘<span>Visarjan Procession</span></div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-placeholder">
+          <div class="gallery-fill gf6">🎊<span>Youth Celebrations</span></div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-placeholder">
+          <div class="gallery-fill gf7">🌸<span>Flower Decorations</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="gallery-upload-note reveal">📸 Replace placeholders above with your festival photographs</p>
+  </div>
+</section>
+
+<!-- COMMITTEE -->
+<section class="committee" id="committee">
+  <div class="container">
+    <div class="reveal" style="text-align:center; max-width:600px; margin:0 auto 0;">
+      <span class="section-label">The Team</span>
+      <h2 class="section-title">Our <em>Committee</em></h2>
+      <p class="section-intro" style="margin:0 auto;">Dedicated young leaders who give their time and heart to serve the village and uphold our traditions.</p>
+    </div>
+    <div class="members-grid reveal">
+      <div class="member-card">
+        <div class="member-avatar">P</div>
+        <div class="member-name">Prashant Kumar</div>
+        <div class="member-role">President</div>
+      </div>
+      <div class="member-card">
+        <div class="member-avatar">S</div>
+        <div class="member-name">Sunita Devi</div>
+        <div class="member-role">Secretary</div>
+      </div>
+      <div class="member-card">
+        <div class="member-avatar">R</div>
+        <div class="member-name">Rajan Behera</div>
+        <div class="member-role">Treasurer</div>
+      </div>
+      <div class="member-card">
+        <div class="member-avatar">M</div>
+        <div class="member-name">Mamata Sahoo</div>
+        <div class="member-role">Cultural Head</div>
+      </div>
+      <div class="member-card">
+        <div class="member-avatar">D</div>
+        <div class="member-name">Dipak Nayak</div>
+        <div class="member-role">Sports Head</div>
+      </div>
+      <div class="member-card">
+        <div class="member-avatar">A</div>
+        <div class="member-name">Anita Panda</div>
+        <div class="member-role">Social Service</div>
+      </div>
+      <div class="member-card">
+        <div class="member-avatar">B</div>
+        <div class="member-name">Bijay Mohapatra</div>
+        <div class="member-role">Decoration Head</div>
+      </div>
+      <div class="member-card">
+        <div class="member-avatar">K</div>
+        <div class="member-name">Kabita Jena</div>
+        <div class="member-role">Publicity Head</div>
+      </div>
+    </div>
+    <p style="text-align:center; margin-top:1.5rem; font-size:0.85rem; color:var(--text-muted); font-style:italic;" class="reveal">
+      Update committee names with actual members of your club.
+    </p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Get In Touch</span>
+      <h2 class="section-title">Contact <em>Us</em></h2>
+      <p class="section-intro">Want to join, donate, or collaborate? We'd love to hear from you.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info-block reveal">
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div class="contact-item-text">
+            <strong>Address</strong>
+            <p>Kadalipal Village,<br>Odisha, India</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div class="contact-item-text">
+            <strong>Phone</strong>
+            <p>+91 XXXXX XXXXX<br>(Update with your number)</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📧</div>
+          <div class="contact-item-text">
+            <strong>Email</strong>
+            <p>ganeshpujayouthclub<br>@kadalipal.org</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🕐</div>
+          <div class="contact-item-text">
+            <strong>Reach Us</strong>
+            <p>Daily: 5 PM – 8 PM<br>During festival: All day</p>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form reveal">
+        <h3 class="form-title">Send a Message</h3>
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" placeholder="Enter your name">
+        </div>
+        <div class="form-group">
+          <label>Phone / Email</label>
+          <input type="text" placeholder="Contact details">
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="Write your message here..."></textarea>
+        </div>
+        <button class="btn-submit" onclick="alert('🙏 Thank you! We will get back to you shortly. Jai Ganesh!')">
+          🪔 Send Message
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span class="footer-om">ॐ</span>
+  <div class="footer-name">Ganesh Puja Youth Club</div>
+  <div class="footer-sub">Kadalipal Village, Odisha · Ganpati Bappa Morya!</div>
+  <ul class="footer-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#activities">Activities</a></li>
+    <li><a href="#events">Events</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="footer-bottom">
+    &copy; 2025 <strong>Ganesh Puja Youth Club, Kadalipal Village</strong>. Made with 🧡 for our community.
+  </div>
+</footer>
+
+<script>
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => observer.observe(el));
+
+  // Nav active highlight
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 80) current = s.id;
+    });
+    navLinks.forEach(a => {
+      a.style.color = a.getAttribute('href') === '#' + current
+        ? 'var(--gold-light)' : '';
+    });
+  });
+</script>
+</body>
+</html>
